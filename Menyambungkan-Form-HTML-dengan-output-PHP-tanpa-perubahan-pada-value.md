@@ -1,4 +1,3 @@
-## Menyambungkan Form HTML dengan output PHP
 Sebagai pengantar form ini akan terdirii dari dua file yang memiliki ekstensi *.html* sebagai form input dengan *.php* sebagai penampil output. 
 1.  Pertama tama kita akan membuat form HTML seperti ini,
 <br><br>
